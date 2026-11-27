@@ -1,0 +1,41 @@
+## 12. DNS Cache Investigation
+
+### Objective
+Review cached DNS records to identify domains and IP addresses previously resolved by the Windows endpoint.
+
+### Command Executed
+
+```powershell
+Get-DnsClientCache |
+Select-Object Entry,Name,Data |
+Format-Table -AutoSize
+```
+
+### Actual Findings
+
+- Multiple domains containing the FitGirl Repacks name were present in the DNS cache.
+- Several domains resolved to the same IPv4 address: `109.94.209.70`.
+- Multiple reverse DNS records associated this IP with different domain names.
+- Local network records were also observed:
+  - `LelokaAlienware.mshome.net`
+  - `192.168.137.1`
+  - `192.168.137.87`
+
+### Security Assessment
+
+The presence of numerous unofficial game-repack-related domains warrants further investigation.
+
+However, DNS cache entries alone do not prove that the user visited every domain, downloaded files, executed malware or experienced a compromise.
+
+The originating application and associated network connections have not yet been established.
+
+### Recommended Follow-up
+
+1. Review browser history and downloads.
+2. Identify the process responsible for DNS queries.
+3. Correlate DNS records with network connection timestamps.
+4. Review downloaded executable files.
+5. Perform an antivirus scan.
+6. Check relevant endpoint security alerts.
+
+**Preliminary status:** Suspicious DNS activity requiring contextual investigation. No confirmed compromise.
