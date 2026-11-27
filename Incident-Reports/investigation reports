@@ -1,0 +1,34 @@
+## 10. Digital Signature Verification
+
+### Objective
+Verify the authenticity of the Microsoft Copilot executable identified during process investigation.
+
+### Command Executed
+
+```powershell
+Get-AuthenticodeSignature "C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" |
+Format-List Status,StatusMessage,SignerCertificate
+```
+
+### Actual Results
+
+| Field | Result |
+|---|---|
+| Status | Valid |
+| Status Message | Signature verified |
+| Publisher | Microsoft Corporation |
+| Certificate Issuer | Microsoft Code Signing PCA 2024 |
+| Certificate Valid From | 17 April 2026 |
+| Certificate Valid Until | 16 April 2027 |
+
+### SOC Analyst Assessment
+
+The executable's digital signature was successfully verified.
+
+The certificate identifies Microsoft Corporation as the signer and was within its validity period during this investigation.
+
+This supports the legitimacy of the executable but does not independently establish that all its behavior is safe.
+
+Further investigation should consider its SHA256 hash, process ancestry and network activity.
+
+**Finding:** No signature-related concern identified.
