@@ -52,6 +52,10 @@ I'm building practical skills to become a SOC Analyst L1 by completing hands-on 
 | 56–70 | Python threat intelligence automation | ⏳ Planned |
 | 71–90 | SOC investigations | ⏳ Planned |
 
+## Daily Learning Logs
+
+## Hands-on Lab Evidence
+
 ## 🛠️ Tools and Technologies
 
 Windows, PowerShell, Sysmon, Splunk, Wireshark, Python, Linux, GitHub, and security analysis tools.
