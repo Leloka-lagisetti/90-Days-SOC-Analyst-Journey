@@ -32,3 +32,75 @@ This supports the legitimacy of the executable but does not independently establ
 Further investigation should consider its SHA256 hash, process ancestry and network activity.
 
 **Finding:** No signature-related concern identified.
+
+
+## 11. SHA256 Hash Verification
+
+### Objective
+Calculate the SHA256 hash of the Microsoft Copilot executable for file identification and threat intelligence investigation.
+
+### Command Executed
+
+```powershell
+Get-FileHash "C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" -Algorithm SHA256
+```
+
+### Actual Result
+
+| Field | Value |
+|---|---|
+| Algorithm | SHA256 |
+| Status | Successfully calculated |
+| SHA256 | 54E9165B18D4B54F94B45F3B9D0C48B119610A71EAF08FF9C6DAF738BFC9DF15 |
+
+### SOC Analyst Assessment
+
+The SHA256 hash was successfully calculated.
+
+This fingerprint can be used for file identification and comparison against approved threat intelligence sources.
+
+No malicious or benign reputation has been established from the hash calculation alone.
+
+**Finding:** Hash collection successful. Reputation validation pending.
+
+## 12. DNS Cache Investigation
+
+### Objective
+Review cached DNS records to identify domains and IP addresses previously resolved by the Windows endpoint.
+
+### Command Executed
+
+```powershell
+Get-DnsClientCache |
+Select-Object Entry,Name,Data |
+Format-Table -AutoSize
+```
+
+### Actual Findings
+
+- Multiple domains containing the FitGirl Repacks name were present in the DNS cache.
+- Several domains resolved to the same IPv4 address: `109.94.209.70`.
+- Multiple reverse DNS records associated this IP with different domain names.
+- Local network records were also observed:
+  - `LelokaAlienware.mshome.net`
+  - `192.168.137.1`
+  - `192.168.137.87`
+
+### Security Assessment
+
+The presence of numerous unofficial game-repack-related domains warrants further investigation.
+
+However, DNS cache entries alone do not prove that the user visited every domain, downloaded files, executed malware or experienced a compromise.
+
+The originating application and associated network connections have not yet been established.
+
+### Recommended Follow-up
+
+1. Review browser history and downloads.
+2. Identify the process responsible for DNS queries.
+3. Correlate DNS records with network connection timestamps.
+4. Review downloaded executable files.
+5. Perform an antivirus scan.
+6. Check relevant endpoint security alerts.
+
+**Preliminary status:** Suspicious DNS activity requiring contextual investigation. No confirmed compromise.
