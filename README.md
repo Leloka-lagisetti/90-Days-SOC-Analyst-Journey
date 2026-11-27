@@ -52,9 +52,45 @@ I'm building practical skills to become a SOC Analyst L1 by completing hands-on 
 | 56–70 | Python threat intelligence automation | ⏳ Planned |
 | 71–90 | SOC investigations | ⏳ Planned |
 
-## Daily Learning Logs
+## 📚 Daily Learning Logs
 
-## Hands-on Lab Evidence
+Documenting my daily cybersecurity learning progress.
+
+| Day | Topic | Status |
+|---|---|---|
+| Day 01 | Networking Fundamentals | Completed |
+| Day 02 | IP Addressing and Subnetting | Completed |
+| Day 03 | TCP/IP and Network Protocols | Completed |
+| Day 04 | Outbound TCP Connection Investigation | Completed |
+| Day 05 | Firewalls, VPNs, Proxies and NAT | Upcoming |
+
+## 🔬 Hands-on Lab Evidence
+
+Practical exercises, screenshots, commands and investigation findings from my cybersecurity labs.
+
+## 🚨 SOC Incident Investigation Reports
+
+Documenting simulated SOC alerts, investigation methodology, evidence collection, risk assessment and escalation decisions.
+
+## 💻 Projects
+
+| Project | Description | Status |
+|---|---|---|
+| Windows Security Monitoring | Sysmon and Windows event analysis | Planned |
+| Splunk SIEM | Log monitoring and detection | Planned |
+| Brute Force Detection | Authentication event analysis | Planned |
+| Network Traffic Analysis | Wireshark and PCAP investigation | Planned |
+| Python Threat Intelligence | IOC analysis automation | Planned |
+
+## 📈 Skills Developed
+
+- Networking and TCP/IP
+- Windows Security
+- PowerShell
+- SIEM and log analysis
+- Incident investigation
+- Threat intelligence
+- Python automation
 
 ## 🛠️ Tools and Technologies
 
