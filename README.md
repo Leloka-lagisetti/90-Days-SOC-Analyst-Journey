@@ -56,13 +56,15 @@ I'm building practical skills to become a SOC Analyst L1 by completing hands-on 
 
 Documenting my daily cybersecurity learning progress.
 
-| Day | Topic | Status |
-|---|---|---|
-| Day 01 | Networking Fundamentals | Completed |
-| Day 02 | IP Addressing and Subnetting | Completed |
-| Day 03 | TCP/IP and Network Protocols | Completed |
-| Day 04 | Outbound TCP Connection Investigation | Completed |
-| Day 05 | Firewalls, VPNs, Proxies and NAT | Upcoming |
+| **Day** | **Topic**                             | **Status** |
+| ------- | ------------------------------------- | ---------- |
+| Day 01  | Networking Fundamentals               | Completed  |
+| Day 02  | IP Addressing and Subnetting          | Completed  |
+| Day 03  | TCP/IP and Network Protocols          | Completed  |
+| Day 04  | Outbound TCP Connection Investigation | Completed  |
+| Day 05  | DNS, HTTP, HTTPS and TLS               | Completed  |
+| Day 06  | Firewalls, VPNs, Proxies and NAT      | Upcoming   |
+
 
 ## 🔬 Hands-on Lab Evidence
 
