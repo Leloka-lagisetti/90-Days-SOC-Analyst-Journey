@@ -191,3 +191,104 @@ A SOC analyst should correlate process information, DNS records, network telemet
 - Evidence collection
 - SOC incident documentation
 - L1 escalation decisions
+
+
+
+## 10. Digital Signature Verification
+
+### Objective
+Verify the authenticity of the Microsoft Copilot executable identified during process investigation.
+
+### Command Executed
+
+```powershell
+Get-AuthenticodeSignature "C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" |
+Format-List Status,StatusMessage,SignerCertificate
+```
+
+### Actual Results
+
+| Field | Result |
+|---|---|
+| Status | Valid |
+| Status Message | Signature verified |
+| Publisher | Microsoft Corporation |
+| Certificate Issuer | Microsoft Code Signing PCA 2024 |
+| Certificate Valid From | 17 April 2026 |
+| Certificate Valid Until | 16 April 2027 |
+
+### SOC Analyst Assessment
+
+The executable's digital signature was successfully verified.
+
+The certificate identifies Microsoft Corporation as the signer and was within its validity period during this investigation.
+
+This supports the legitimacy of the executable but does not independently establish that all its behavior is safe.
+
+Further investigation should consider its SHA256 hash, process ancestry and network activity.
+
+**Finding:** No signature-related concern identified.
+
+
+## 11. SHA256 Hash Verification
+
+### Objective
+Calculate the SHA256 hash of the Microsoft Copilot executable for file identification and threat intelligence investigation.
+
+### Command Executed
+
+```powershell
+Get-FileHash "C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" -Algorithm SHA256
+```
+
+### Actual Result
+
+| Field | Value |
+|---|---|
+| Algorithm | SHA256 |
+| Status | Successfully calculated |
+| SHA256 | 54E9165B18D4B54F94B45F3B9D0C48B119610A71EAF08FF9C6DAF738BFC9DF15 |
+
+### SOC Analyst Assessment
+
+The SHA256 hash was successfully calculated.
+
+This fingerprint can be used for file identification and comparison against approved threat intelligence sources.
+
+No malicious or benign reputation has been established from the hash calculation alone.
+
+**Finding:** Hash collection successful. Reputation validation pending.
+
+## 12. Overall Investigation Conclusion
+
+### Summary
+
+The investigation examined outbound TCP connections and the associated Microsoft Copilot executable.
+
+The following verification activities were completed:
+
+- Process identification
+- Executable inspection
+- Digital signature verification
+- SHA256 hash calculation
+
+### Key Findings
+
+1. The executable's digital signature was valid.
+2. Microsoft Corporation was identified as the signer.
+3. SHA256 hash collection was successful.
+4. Hash reputation validation remains pending.
+
+### Final Assessment
+
+The available evidence supports the authenticity of the examined executable's digital signature.
+
+However, these findings do not independently establish that all observed network activity is benign.
+
+Additional correlation with process ancestry, destination information, DNS records and network activity is required.
+
+**Investigation status:** Partially completed.
+
+**Malicious activity confirmed:** No.
+
+**Recommended action:** Continue network and process behaviour analysis before reaching a final classification.
