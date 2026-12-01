@@ -1,35 +1,28 @@
-
 # Technical Labs
 
-This section documents my hands-on cybersecurity learning and technical exercises as part of my 90-Day SOC Analyst Journey.
-
-The objective is to develop practical skills in networking, Windows security, Linux, endpoint investigation, and security tools.
+This section contains hands-on cybersecurity exercises and investigations from the 90-Day SOC Analyst Journey.
 
 ## Lab Categories
 
 | Category | Focus | Status |
 |---|---|---|
-| Networking Labs | IP addressing, subnetting and traffic analysis | Planned |
-| Windows Security Labs | Event logs, authentication and process investigation | Planned |
-| Linux Security Labs | Linux logs and system security | Planned |
-| Security Tools | Wireshark, Nessus and Sysmon | Planned |
-| SIEM Labs | Splunk and Microsoft Sentinel | Not started |
+| [Networking Labs](./01-Networking-Labs/) | IP addressing, subnetting and TCP/SMB traffic investigation | Completed labs documented |
+| [Windows Security Labs](./02-Windows-Security-Labs/) | Event logs, authentication and process investigation | Practical work in progress |
+| [Linux Security Labs](./03-Linux-Security-Labs/) | Linux authentication and system log analysis | Planned |
+| [Security Tools](./04-Security-Tools/) | Nessus, Sysmon and Wireshark exercises | Planned |
+| [SIEM Labs](./05-SIEM-Labs/) | Splunk and Microsoft Sentinel | Planned |
 
 ## Lab Documentation Standard
 
-Each completed lab will include:
+Each lab should include:
+- Objective and authorized environment.
+- Tools and commands used.
+- Procedure and collected telemetry.
+- Observations separated from interpretation.
+- Evidence screenshots or sample data.
+- Security relevance and limitations.
+- Key takeaways and completion status.
 
-- Objective
-- Lab environment
-- Tools and commands used
-- Step-by-step procedure
-- Observations and findings
-- Screenshots or other evidence
-- Security relevance
-- Key takeaways
+All exercises are performed in authorized personal or otherwise permitted environments. Sensitive information is removed from public evidence.
 
-## Learning Approach
-
-All labs are conducted in authorized, personal or otherwise permitted environments. Evidence is documented with sensitive information removed.
-
-**Note:** A lab is marked completed only after the practical exercise has been performed and its results documented.
+**Completion rule:** A lab is marked completed only after practical work and its results are documented.
