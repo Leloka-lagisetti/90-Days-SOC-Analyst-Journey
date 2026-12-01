@@ -125,3 +125,34 @@ Refer to the evidence stored in:
 - Digital signature verification helps assess publisher authenticity.
 - SHA-256 hashes support file identification and reputation checks.
 - SOC conclusions must be based on correlated evidence, not assumptions.
+
+# Learning Journal: Windows Authentication and PowerShell Investigation
+
+## Topics Covered
+- Windows Event IDs 4624, 4625, 4672 and 5140.
+- Windows logon types.
+- Brute-force attack investigation.
+- Privileged account monitoring.
+- Network share access investigation.
+- Suspicious outbound HTTPS connections.
+- PowerShell EncodedCommand analysis.
+- Base64 decoding.
+- Suspicious executable download investigation.
+
+## Practical Skills
+- PowerShell process identification.
+- Process ID and parent process investigation.
+- SHA256 hash calculation.
+- Digital signature verification.
+- Network connection investigation.
+- Incident escalation.
+
+## Key Takeaway
+
+I learned how to correlate Windows authentication events, privileged access, PowerShell execution and outbound network activity to investigate potential security incidents.
+
+## Next Learning Objectives
+- Perform practical PowerShell investigation.
+- Analyse Windows Event Viewer and Sysmon logs.
+- Build detection queries in Splunk.
+- Investigate similar alerts using Microsoft Sentinel and KQL.
