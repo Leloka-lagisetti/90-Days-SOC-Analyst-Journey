@@ -8,6 +8,7 @@ This section contains completed practical networking investigations and exercise
 |---|---|---|
 | [IP Address Analysis](./IP-Address-Analysis/) | IPv4 configuration, private ranges and subnetting | Completed |
 | [Network Traffic Analysis](./Network-Traffic-Analysis/) | TCP connections, process attribution, SMB and firewall review | Completed |
+| [Firewall, VPN, Proxy and NAT](./Firewall-VPN-Proxy-NAT/) | Effective firewall policy, application rules, VPN services/adapters, proxy settings and VMware NAT | Practical completed; screenshots pending |
 
 ## Investigation Standard
 
