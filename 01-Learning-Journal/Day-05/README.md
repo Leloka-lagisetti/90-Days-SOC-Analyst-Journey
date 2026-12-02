@@ -2,7 +2,7 @@
 
 **Challenge:** 90-Day SOC Analyst Journey  
 **Topic:** Network Security Infrastructure  
-**Status:** Practical checks completed; screenshot upload pending.
+**Status:** Practical checks and evidence upload completed.
 
 ## 1. Learning Objectives
 
@@ -129,7 +129,7 @@ Key observed results:
 - WinHTTP and current-user proxy settings showed direct access/no configured proxy in the inspected locations.
 - VMware NAT Service and DHCP Service were running. VMware's VMnet8 configuration specified 192.168.35.2/24 on VMnet8, with the host adapter at 192.168.35.1. End-to-end guest NAT translation was not tested.
 
-**Evidence note:** Practical screenshots were reviewed during the session. Upload sanitized screenshots to the lab Evidence folder before treating repository evidence collection as complete.
+**Evidence note:** All seven practical screenshots are present in the lab's GitHub Evidence folder. Review the images for unnecessary host-specific identifiers before sharing the public portfolio.
 
 ## 6. Key Takeaways
 
