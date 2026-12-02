@@ -138,6 +138,12 @@ Do not execute unknown files on a production endpoint. Use an isolated analysis 
 
 Event availability depends on audit policy, PowerShell logging and Sysmon configuration.
 
+## 10. Additional Event ID 4688 Investigation (2026-12-02)
+
+A follow-up controlled investigation inspected Windows Security process-creation events, correlated a Notepad launch to the PowerShell ISE session, reviewed token elevation, verified Authenticode signatures and SHA-256 hashes, and restored the Process Creation audit subcategory to its original `No Auditing` setting. The detailed findings, exact observed process IDs, limitations and assessment are documented in [Process-Creation-Event-4688-Investigation.md](./Process-Creation-Event-4688-Investigation.md).
+
+**Updated practical status:** Process inventory, process attribution, signature/hash checks and the controlled Event ID 4688 test have been completed. The earlier Explorer parent PID remains unresolved. The new 2026-12-02 screenshots were reviewed in the session but have not yet been committed to the repository.
+
 ## 10. Evidence
 
 The existing evidence folder contains:
