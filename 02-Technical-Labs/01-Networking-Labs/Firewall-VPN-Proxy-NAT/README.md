@@ -3,7 +3,7 @@
 **Investigation date:** 2026-12-02  
 **Environment:** Personal Windows endpoint; Windows PowerShell ISE 5.1  
 **Activity type:** Authorized local configuration and network-state review  
-**Status:** Practical checks completed; screenshot evidence still needs to be uploaded to this repository.
+**Status:** Practical checks completed; seven evidence screenshots are present in the repository.
 
 ## 1. Objectives
 
@@ -192,4 +192,14 @@ No endpoint compromise or malicious activity is claimed by this lab. Findings ar
 
 ## 12. Evidence
 
-Screenshots from the 2026-12-02 practical were reviewed during the session. They still need to be uploaded to this lab's Evidence folder after redacting local account names and other unnecessary host-specific details.
+Seven screenshots for the 2026-12-02 practical are present in the `Evidence/` folder:
+
+- `01-Firewall-Effective-Policy.png`
+- `02-AnyDesk-Cleanup.png`
+- `03-TeamViewer-Investigation.png`
+- `04-Apache-Service-Check.png`
+- `05-VPN-Adapters-and-Routes.png`
+- `06-Proxy-Configuration.png`
+- `07-VMware-NAT-Investigation.png`
+
+The files are verified as present in the GitHub repository. Review each image in GitHub to ensure no unnecessary account names, SIDs, MAC addresses or other host-specific identifiers are exposed before sharing the public portfolio link.
