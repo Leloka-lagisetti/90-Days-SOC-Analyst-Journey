@@ -3,7 +3,7 @@
 **Investigation date:** 2026-12-03  
 **Environment:** Personal Windows endpoint; Windows PowerShell ISE 5.1  
 **Scope:** Security log health, process-creation events, successful logons, failed logons and audit-log-clearing events  
-**Status:** Practical queries completed; screenshot evidence upload/review pending.
+**Status:** Practical queries and screenshot evidence upload completed; Splunk exercise pending.
 
 ## 1. Objectives
 
@@ -16,13 +16,16 @@
 
 ## 2. Security log health
 
-The Security log query returned:
+The Security log health query was captured twice during the exercise. The initial check returned 32,828 records; the later Screenshot 01 recapture showed 32,094 records. The reason for the difference was not determined, so both are retained as point-in-time observations.
+
+The later screenshot also showed:
 
 | Property | Observed value |
 |---|---:|
 | Log name | Security |
 | Enabled | True |
-| Record count | 32,828 |
+| Record count (initial check) | 32,828 |
+| Record count (Screenshot 01 recapture) | 32,094 |
 | Maximum size | 20,971,520 bytes |
 
 This verified that the Security log was enabled and contained records at the time of collection.
@@ -165,4 +168,13 @@ Get-WinEvent -FilterHashtable @{
 
 ## 10. Evidence
 
-The practical outputs were shared during the investigation. Sanitized screenshots for this Day 6 exercise have not yet been confirmed in this lab's GitHub Evidence folder. Add them only after reviewing and redacting personal account and device identifiers.
+Six reviewed screenshots were uploaded to the [evidence folder](evidence/):
+
+- [01 – Security Log Health](evidence/01-Security-Log-Health.png)
+- [02 – Event ID 4688 Process Creation](evidence/02-Event-4688-Process-Creation.png)
+- [03 – Event ID 4624 Successful Logons](evidence/03-Event-4624-Successful-Logons.webp)
+- [04 – Event ID 4625 Failed Logons](evidence/04-Event-4625-Failed-Logons.png)
+- [05 – Event ID 1102 Security Log Cleared](evidence/05-Event-1102-Security-Log-Cleared.png)
+- [06 – Windows Audit Policy](evidence/06-Windows-Audit-Policy.png)
+
+Personal account and device identifiers were kept out of the public evidence set. The Event ID 4624 screenshot is stored in WebP format; the remaining screenshots are PNGs.
