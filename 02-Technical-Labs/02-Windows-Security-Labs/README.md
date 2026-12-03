@@ -8,6 +8,7 @@ This section contains practical Windows security investigation exercises complet
 |---|---|
 | [Windows Event Viewer](./Windows-Event-Viewer/) | Windows Security Event IDs and event correlation |
 | [Failed Login Analysis](./Failed-Login-Analysis/) | Authentication failures, successful logons and brute-force investigation |
+| [Authentication and Audit Log Analysis](./Authentication-and-Audit-Log-Analysis/) | Practical review of Event IDs 4624, 4625, 4688 and 1102, including logon-type analysis |
 | [Process Investigation](./Process-Investigation/) | Windows processes, PowerShell and suspicious executable analysis |
 
 ## Skills Developed
