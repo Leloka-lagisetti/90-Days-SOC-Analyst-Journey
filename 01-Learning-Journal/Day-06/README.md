@@ -2,7 +2,7 @@
 
 **Challenge:** 90-Day SOC Analyst Journey  
 **Topic:** Windows Security Event Investigation  
-**Status:** Practical queries completed; sanitized screenshot upload and Splunk exercise pending.
+**Status:** Practical queries and six screenshot uploads completed; Splunk exercise pending.
 
 ## 1. Learning Objectives
 
@@ -27,7 +27,9 @@
 ### Security log health
 
 - Security log enabled.
-- Record count observed: 32,828.
+- Initial record count: 32,828.
+- Later Screenshot 01 recapture: 32,094 records.
+- The reason for the difference between captures was not determined.
 - Maximum size observed: 20,971,520 bytes.
 
 ### Event ID 4688
@@ -69,7 +71,7 @@ See [Authentication and Audit Log Investigation](../../02-Technical-Labs/02-Wind
 
 ## 6. Evidence and Next Steps
 
-- [ ] Capture and upload sanitized screenshots for the Day 6 queries.
-- [ ] Review the report for any accidental account or host identifiers before sharing.
+- [x] Capture and upload six reviewed screenshots for the Day 6 queries.
+- [x] Review the public evidence for account and host identifiers.
 - [ ] Complete a basic Splunk search exercise.
 - [ ] Practise summarising authentication evidence as an L1 SOC analyst.
