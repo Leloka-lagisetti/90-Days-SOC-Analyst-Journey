@@ -13,8 +13,9 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 | Day 02 | IP Addressing and Subnetting | Completed | [View](Day-02/) |
 | Day 03 | TCP/IP and Network Protocols | Completed | [View](Day-03/) |
 | Day 04 | Outbound TCP Connection Investigation | Completed | [View](Day-04/) |
-| Day 05 | Firewalls, VPNs, Proxies and NAT | Upcoming | [View](Day-05/) |
-| Day 06–90 | Upcoming learning activities | Planned | Coming soon |
+| Day 05 | Firewalls, VPNs, Proxies and NAT | Completed | [View](Day-05/) |
+| Day 06 | Windows Event Log Analysis | In Progress | [View](Day-06/) |
+| Day 07–90 | Upcoming learning activities | Planned | Coming soon |
 
 ## Daily Learning Record
 
