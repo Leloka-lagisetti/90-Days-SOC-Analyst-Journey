@@ -30,6 +30,7 @@ My current focus is building practical SOC capabilities through endpoint and net
 - **IP Address Analysis:** Windows network configuration, IPv4 private ranges and subnet calculations.
 - **Network Traffic Analysis:** TCP connection inventory, process attribution, SMB listener and share review, and Windows Firewall rule inspection.
 - **Windows Security exercises:** Event Viewer, authentication and process investigation documentation with collected screenshots.
+- **Splunk SIEM ingestion and detection prototype:** Configured a Windows Universal Forwarder to send Windows Security events to Splunk Enterprise on an Ubuntu VM; verified receiver connectivity, indexed XML event data, investigated Event ID 4625 and validated a threshold-based SPL search. Screenshot upload and persistent scheduled-alert setup remain pending. See the [Splunk lab report](./02-Technical-Labs/05-SIEM-Labs/Splunk/).
 
 ### Investigation project
 
