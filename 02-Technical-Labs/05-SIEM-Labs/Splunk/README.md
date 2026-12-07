@@ -3,7 +3,7 @@
 **Exercise date:** 2026-12-07  
 **Platform:** Splunk Enterprise 10.6.2.5  
 **Environment:** Ubuntu VMware NAT guest receiving Windows 11 host telemetry  
-**Status:** Core ingestion and search practical completed. Splunk screenshots and persistent alert setup remain pending.
+**Status:** Core ingestion and search practical completed. Seven privacy-reviewed screenshots are prepared locally; their binary upload and persistent alert setup remain pending.
 
 ## 1. Objectives
 
@@ -240,18 +240,22 @@ index=main sourcetype="XmlWinEventLog:Security"
 - No matching 4688 process record was found for the caller PID in the selected search; no unsupported process relationship is claimed.
 - The tested threshold uses fixed 10-minute buckets, not a sliding time window.
 - No persistent alert has been created or tested.
-- Public reporting omits the endpoint's hostname and subject account identifier. Review screenshots for personal identifiers before uploading them.
+- Public screenshots have hostname and subject-account values redacted where visible.
 
 ## 11. Evidence and Next Steps
 
-The Splunk screenshots from this practical were captured during the session but have **not yet been uploaded to this repository**.
+Seven privacy-reviewed screenshots were prepared as grayscale JPEGs. The evidence inventory is in the [evidence folder](evidence/README.md). The screenshot binaries are **not yet in the GitHub repository**; they are ready to be uploaded to this folder:
 
-- [ ] Upload receiver connection verification screenshot.
-- [ ] Upload indexed source inventory screenshot.
-- [ ] Upload Event ID distribution screenshot.
-- [ ] Upload Event ID 4625 details screenshot after privacy review.
-- [ ] Upload Event ID 4688 process sample screenshot after privacy review.
-- [ ] Upload threshold validation and restored-production-threshold screenshots.
+1. `01-Forwarder-Receiver-Connections.jpg`
+2. `02-Windows-Security-Indexed-Source.jpg`
+3. `03-Windows-Security-Event-ID-Distribution.jpg`
+4. `04-Event-4625-Failed-Logon-Details.jpg`
+5. `05-Event-4625-Authentication-Context.jpg`
+6. `06-Failed-Logon-Detection-Validation.jpg`
+7. `07-Failed-Logon-Detection-Production-Threshold.jpg`
+
+Remaining work:
+- [ ] Upload the seven prepared JPG files to this lab's `evidence/` folder.
 - [ ] Save the SPL search and configure a persistent scheduled alert.
 - [ ] Revisit the detection with a sliding-window approach and controlled test data.
 
