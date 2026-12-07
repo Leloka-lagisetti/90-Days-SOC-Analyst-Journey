@@ -7,7 +7,7 @@ This section contains hands-on security monitoring, alert triage and detection e
 - [Splunk](./Splunk/)
 - [Microsoft Sentinel](./Microsoft-Sentinel/)
 
-## Planned Investigation Types
+## Investigation Types
 
 - Windows authentication monitoring.
 - Failed-login and brute-force detection.
@@ -15,4 +15,11 @@ This section contains hands-on security monitoring, alert triage and detection e
 - Suspicious network activity investigation.
 - Alert triage, false-positive analysis and incident documentation.
 
-**Status:** Platform-specific SIEM labs are planned. Practical searches and detections will be marked complete only after execution and evidence collection.
+## Current Status
+
+| Platform | Status | Evidence / Next Work |
+|---|---|---|
+| Splunk | Core Windows Security ingestion and initial SPL detection practical completed | [View Splunk lab](./Splunk/). Upload screenshots, save the search and configure a persistent alert. |
+| Microsoft Sentinel | Planned | Data connector, KQL investigation and analytics-rule practical pending. |
+
+Practical work is marked complete only after execution and its results are documented. Search prototypes are not described as scheduled alerts unless an alert has actually been saved and tested.
