@@ -2,7 +2,7 @@
 
 **Challenge:** 90-Day SOC Analyst Journey  
 **Topics:** Windows Security Event Investigation, Splunk Enterprise, Universal Forwarder and SPL  
-**Status:** Core practical exercises completed; Splunk evidence uploads and persistent alert configuration remain pending.
+**Status:** Core Windows and Splunk practical exercises completed; seven privacy-reviewed Splunk screenshots prepared locally, binary upload pending; persistent alert configuration remains pending.
 
 ## 1. Learning Objectives
 
