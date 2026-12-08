@@ -15,7 +15,8 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 | Day 04 | Outbound TCP Connection Investigation | Completed | [View](Day-04/) |
 | Day 05 | Firewalls, VPNs, Proxies and NAT | Completed | [View](Day-05/) |
 | Day 06 | Windows Event Logs and Splunk SIEM | Core practical completed; evidence and alert finalization pending | [View](Day-06/) |
-| Day 07–90 | Upcoming learning activities | Planned | Coming soon |
+| Day 07 | Windows Authentication and Session Investigation with Splunk | Core practical completed; screenshots pending | [View](Day-07/) |
+| Day 08–90 | Upcoming learning activities | Planned | Coming soon |
 
 ## Daily Learning Record
 
