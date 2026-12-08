@@ -45,4 +45,4 @@ Build practical cybersecurity knowledge and an evidence-based portfolio covering
 
 **Target role:** SOC Analyst L1  
 **Challenge duration:** 90 Days  
-**Portfolio:** [90-Days-SOC-Analyst-Journey](https://github.com/Madmaccode/90-Days-SOC-Analyst-Journey)
+**Portfolio:** [90-Days-SOC-Analyst-Journey](https://github.com/Leloka-lagisetti/90-Days-SOC-Analyst-Journey)
