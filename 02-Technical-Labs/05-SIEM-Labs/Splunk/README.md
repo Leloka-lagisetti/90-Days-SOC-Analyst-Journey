@@ -7,7 +7,7 @@
 
 ## Additional Authentication Investigation
 
-The follow-on Day 7 exercise analysed Event IDs 4624, 4672, 4634 and 4647, correlated authentication activity using Logon ID and account SID, and practised multi-event SPL field normalization. See the [Day 7 Authentication Investigation report](Day-07-Authentication-Investigation/README.md) and [Day 7 Learning Journal](../../../../01-Learning-Journal/Day-07/README.md). Day 7 screenshots are not yet published because visible account identifiers require redaction.
+The follow-on Day 7 exercise analysed Event IDs 4624, 4672, 4634 and 4647, correlated authentication activity using Logon ID and account SID, and practised multi-event SPL field normalization. See the [Day 7 Authentication Investigation report](Day-07-Authentication-Investigation/README.md) and [Day 7 Learning Journal](../../../01-Learning-Journal/Day-07/README.md). Day 7 screenshots are not yet published because visible account identifiers require redaction.
 
 ## 1. Objectives
 
