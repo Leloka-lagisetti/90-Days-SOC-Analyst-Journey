@@ -1,7 +1,7 @@
 # Day 7 Splunk Evidence
 
 **Exercise date:** 2026-12-08  
-**Status:** Eight screenshots identified in existing uploads, privacy-reviewed and redacted. The image binaries still need to be uploaded into this GitHub folder.
+**Status:** All eight screenshots are privacy-reviewed, redacted and uploaded in this GitHub folder.
 
 ## Evidence index
 
@@ -22,4 +22,4 @@ The screenshots were recovered from previously uploaded images. Personal account
 
 These screenshots support the Day 7 investigation report. The separate interview scenarios are simulations, not real-world incident claims.
 
-**Upload package:** `Day-07-Splunk-Evidence-Redacted.zip` (eight JPEG screenshots plus this index).
+**Upload verification:** All eight JPEG files listed in this index are present in this GitHub folder. The ZIP package was used to transfer the redacted evidence.
