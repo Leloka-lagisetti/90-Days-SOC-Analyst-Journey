@@ -3,7 +3,7 @@
 **Exercise date:** 2026-12-07  
 **Platform:** Splunk Enterprise 10.6.2.5  
 **Environment:** Ubuntu VMware NAT guest receiving Windows 11 host telemetry  
-**Status:** Day 6 Windows Security ingestion and failed-logon search practical completed. Day 7 authentication/session investigation completed and documented. Day 6 screenshot evidence is uploaded; Day 7 screenshots still require privacy review and upload. Persistent alert setup remains pending.
+**Status:** Day 6 Windows Security ingestion and failed-logon search practical completed. Day 7 authentication/session investigation completed and documented. All seven Day 6 screenshot files are uploaded in the evidence folder; Day 7 screenshots still require privacy review and upload. Persistent alert setup remains pending.
 
 ## Additional Authentication Investigation
 
@@ -248,7 +248,7 @@ index=main sourcetype="XmlWinEventLog:Security"
 
 ## 11. Evidence and Next Steps
 
-Seven privacy-reviewed screenshots were prepared as grayscale JPEGs. The evidence inventory is in the [evidence folder](evidence/README.md). The screenshot binaries are **not yet in the GitHub repository**; they are ready to be uploaded to this folder:
+Seven privacy-reviewed screenshots are uploaded as grayscale JPEGs in the [evidence folder](evidence/README.md):
 
 1. `01-Forwarder-Receiver-Connections.jpg`
 2. `02-Windows-Security-Indexed-Source.jpg`
@@ -259,8 +259,8 @@ Seven privacy-reviewed screenshots were prepared as grayscale JPEGs. The evidenc
 7. `07-Failed-Logon-Detection-Production-Threshold.jpg`
 
 Remaining work:
-- [ ] Upload the seven prepared JPG files to this lab's `evidence/` folder.
-- [ ] Save the SPL search and configure a persistent scheduled alert.
+- [x] Upload the seven privacy-reviewed JPG files to this lab's `evidence/` folder.
+- [ ] Save the SPL search and configure/test a persistent scheduled alert.
 - [ ] Revisit the detection with a sliding-window approach and controlled test data.
 
 Related exercise: [Windows Authentication and Audit Log Investigation](../../02-Windows-Security-Labs/Authentication-and-Audit-Log-Analysis/README.md).
