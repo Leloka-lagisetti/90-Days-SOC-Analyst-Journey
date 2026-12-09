@@ -2,9 +2,9 @@
 
 **Exercise date:** 2026-12-07
 
-Seven Splunk screenshots were captured and reviewed for public sharing. The endpoint hostname and the Windows subject account value have been redacted where visible. Files are prepared locally as grayscale JPEGs to keep the package compact.
+Seven Splunk screenshots were captured, reviewed for public sharing and uploaded to this folder. The endpoint hostname and the Windows subject account value have been redacted where visible. The files are grayscale JPEGs to keep the package compact.
 
-## Evidence files prepared for upload
+## Uploaded evidence files
 
 | File | Evidence |
 |---|---|
@@ -16,6 +16,6 @@ Seven Splunk screenshots were captured and reviewed for public sharing. The endp
 | `06-Failed-Logon-Detection-Validation.jpg` | Temporary threshold of one returning the single observed failed logon |
 | `07-Failed-Logon-Detection-Production-Threshold.jpg` | Production threshold restored to five; no result expected with one observed failure |
 
-**Upload status:** The screenshot files are prepared in a local evidence package but the image binaries have not yet been added to this GitHub folder. Upload the seven JPG files here to complete the evidence publication.
+**Upload status:** All seven JPG evidence files listed above are present in this GitHub folder.
 
 The corresponding exercise report is [../README.md](../README.md).
