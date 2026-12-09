@@ -9,6 +9,10 @@
 
 The follow-on Day 7 exercise analysed Event IDs 4624, 4672, 4634 and 4647, correlated authentication activity using Logon ID and account SID, and practised multi-event SPL field normalization. See the [Day 7 Authentication Investigation report](Day-07-Authentication-Investigation/README.md) and [Day 7 Learning Journal](../../../01-Learning-Journal/Day-07/README.md). Day 7 screenshots are not yet published because visible account identifiers require redaction.
 
+## Day 8: PowerShell Script-Block Triage
+
+The Day 8 follow-on analysed PowerShell Operational Event ID 4104 records, extracted `ScriptBlockText`, and validated marker-based classification in Splunk. The selected 24-hour search returned 90 records: 86 `Other`, 2 `Benign documentation`, and 2 `Known lab simulation`. The `Other` category means only that the records did not match the two controlled test markers; it is not a maliciousness verdict. See the [Day 8 PowerShell Script-Block Triage report](Day-08-PowerShell-Script-Block-Triage/README.md). Final screenshot upload remains pending.
+
 ## 1. Objectives
 
 - Install and run Splunk Enterprise on an Ubuntu lab VM.
