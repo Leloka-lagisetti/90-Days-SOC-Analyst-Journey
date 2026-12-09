@@ -15,7 +15,7 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 | Day 04 | Outbound TCP Connection Investigation | Completed | [View](Day-04/) |
 | Day 05 | Firewalls, VPNs, Proxies and NAT | Completed | [View](Day-05/) |
 | Day 06 | Windows Event Logs and Splunk SIEM | Core practical completed; seven Splunk screenshots uploaded; persistent alert pending | [View](Day-06/) |
-| Day 07 | Windows Authentication, Session Correlation and SOC Interview Scenarios | Practical and scenario practice completed; eight screenshots redacted and packaged; GitHub upload pending | [View](Day-07/) |
+| Day 07 | Windows Authentication, Session Correlation and SOC Interview Scenarios | Practical, scenario practice and eight redacted evidence screenshots completed | [View](Day-07/) |
 | Day 08 | PowerShell Threat Investigation | Planned for 2026-12-09 | To be documented after the session |
 | Day 09–90 | Upcoming learning activities | Planned | Coming soon |
 
@@ -23,7 +23,7 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 ## Current Follow-ups
 
 - **Day 6:** The seven Splunk evidence screenshots are uploaded. Save, schedule and validate the persistent failed-logon alert; later improve the detection with a sliding-window approach.
-- **Day 7:** Core authentication/session investigation and two verbal SOC L1 scenario exercises are complete. Latest scenario assessment: **8.5/10**. Eight Day 7 screenshots have been recovered, privacy-reviewed and packaged; upload the redacted images to the Day 7 evidence folder.
+- **Day 7:** Core authentication/session investigation and two verbal SOC L1 scenario exercises are complete. Latest scenario assessment: **8.5/10**. Eight Day 7 screenshots have been privacy-reviewed, redacted and uploaded to the Day 7 evidence folder.
 - **Day 8:** Planned focus for 2026-12-09 is PowerShell threat investigation: Event IDs 4688, 4103 and 4104, parent-child process analysis, encoded-command review and outbound connection correlation. Use harmless test activity only.
 
 ## Daily Learning Record
