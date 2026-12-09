@@ -2,7 +2,7 @@
 
 **Challenge:** 90-Day SOC Analyst Journey  
 **Topics:** Windows Security Event Investigation, Splunk Enterprise, Universal Forwarder and SPL  
-**Status:** Core Windows and Splunk practical exercises completed; seven privacy-reviewed Splunk screenshots prepared locally, binary upload pending; persistent alert configuration remains pending.
+**Status:** Core Windows and Splunk practical exercises completed; seven privacy-reviewed Splunk screenshots uploaded to GitHub; persistent alert configuration remains pending.
 
 ## 1. Learning Objectives
 
@@ -132,7 +132,7 @@ index=main sourcetype="XmlWinEventLog:Security"
 - [x] Inventory Windows Security Event IDs in Splunk.
 - [x] Investigate one Event ID 4625 and document the failure substatus.
 - [x] Validate a failed-logon threshold search and restore the production test threshold.
-- [ ] Upload the new Splunk screenshots to the repository after reviewing them for identifiers.
+- [x] Review and upload the seven privacy-reviewed Splunk screenshots to the repository.
 - [ ] Save the SPL search and configure/test a persistent scheduled alert.
 - [ ] Revisit process correlation with additional telemetry if available.
 
