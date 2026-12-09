@@ -16,7 +16,7 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 | Day 05 | Firewalls, VPNs, Proxies and NAT | Completed | [View](Day-05/) |
 | Day 06 | Windows Event Logs and Splunk SIEM | Core practical completed; seven Splunk screenshots uploaded; persistent alert pending | [View](Day-06/) |
 | Day 07 | Windows Authentication, Session Correlation and SOC Interview Scenarios | Practical and scenario practice completed; screenshots pending privacy review/upload | [View](Day-07/) |
-| Day 08 | PowerShell Threat Investigation | Planned for 2026-12-09 | [Preparation](Day-08/) |
+| Day 08 | PowerShell Threat Investigation | Planned for 2026-12-09 | To be documented after the session |
 | Day 09–90 | Upcoming learning activities | Planned | Coming soon |
 
 
