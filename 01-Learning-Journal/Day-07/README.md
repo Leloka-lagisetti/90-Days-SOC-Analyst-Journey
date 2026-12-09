@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-08  
 **Tools:** Splunk Enterprise 10.6.2.5, Windows Security Event Logs, Splunk SPL  
-**Status:** Core practical and scenario practice completed; eight Day 7 screenshots have been recovered, redacted and packaged. Upload to GitHub remains pending.
+**Status:** Core practical, scenario practice and eight-screenshot evidence publication completed. All eight redacted screenshots are present in the GitHub evidence folder.
 
 ## Learning Goals
 
