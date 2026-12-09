@@ -124,7 +124,7 @@ The scenario outcomes are learning assessments only. No real compromise was esta
 - [x] Construct a multi-event SPL query using `rex`, `coalesce()`, `case()` and `sort`.
 - [x] Locate and privacy-review eight existing Day 7 screenshots.
 - [x] Redact account, workstation/domain, SID and per-session identifiers.
-- [ ] Upload the eight redacted screenshots to the [Day 7 evidence folder](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-07-Authentication-Investigation/evidence/).
+- [x] Upload all eight redacted screenshots to the [Day 7 evidence folder](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-07-Authentication-Investigation/evidence/).
 
 ## Detailed Report
 
