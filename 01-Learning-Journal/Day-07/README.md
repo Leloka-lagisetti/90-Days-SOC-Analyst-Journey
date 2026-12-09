@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-08  
 **Tools:** Splunk Enterprise 10.6.2.5, Windows Security Event Logs, Splunk SPL  
-**Status:** Core practical completed; Day 7 screenshots still require privacy review and upload.
+**Status:** Core practical and scenario practice completed; eight Day 7 screenshots have been recovered, redacted and packaged. Upload to GitHub remains pending.
 
 ## Learning Goals
 
@@ -122,8 +122,10 @@ The scenario outcomes are learning assessments only. No real compromise was esta
 - [x] Correlate a 4624 and 4634 service session using Logon ID.
 - [x] Correlate 4624 and 4647 using Logon ID and matching SID.
 - [x] Construct a multi-event SPL query using `rex`, `coalesce()`, `case()` and `sort`.
-- [ ] Redact and upload Day 7 screenshots to GitHub.
+- [x] Locate and privacy-review eight existing Day 7 screenshots.
+- [x] Redact account, workstation/domain, SID and per-session identifiers.
+- [ ] Upload the eight redacted screenshots to the [Day 7 evidence folder](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-07-Authentication-Investigation/evidence/).
 
 ## Detailed Report
 
-See [Day 7 Splunk Authentication Investigation](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-07-Authentication-Investigation/README.md) for the full investigation, SPL searches, findings and limitations.
+See [Day 7 Splunk Authentication Investigation](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-07-Authentication-Investigation/README.md) for the full investigation, SPL searches, findings and limitations. The [Day 7 evidence index](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-07-Authentication-Investigation/evidence/README.md) lists the eight redacted screenshots prepared for upload.
