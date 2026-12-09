@@ -3,7 +3,7 @@
 **Date:** 2026-12-08  
 **Platform:** Splunk Enterprise 10.6.2.5  
 **Data:** Windows Security channel, index `main`, sourcetype `XmlWinEventLog:Security`  
-**Status:** Core investigation completed. Eight screenshots recovered from existing uploads, privacy-reviewed, redacted and packaged; binary upload remains pending.
+**Status:** Core investigation completed. Eight privacy-reviewed and redacted screenshots are uploaded in the evidence folder.
 
 ## 1. Objective
 
@@ -206,7 +206,7 @@ See the [Day 7 evidence index](evidence/README.md) for the eight filenames and w
 
 - [x] Locate eight relevant screenshots from existing uploads.
 - [x] Redact personal account, workstation/domain, SID and per-session identifiers.
-- [ ] Upload the eight redacted JPEGs into the [Day 7 evidence folder](evidence/).
+- [x] Upload all eight redacted JPEGs into the [Day 7 evidence folder](evidence/).
 - [x] Complete the core authentication investigation and SPL correlation exercise.
 
 **Related work:** [Day 7 Learning Journal](../../../../01-Learning-Journal/Day-07/README.md) and [Splunk SIEM Lab Overview](../README.md).
