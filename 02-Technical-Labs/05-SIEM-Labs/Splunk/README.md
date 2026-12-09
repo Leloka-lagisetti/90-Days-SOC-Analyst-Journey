@@ -3,7 +3,7 @@
 **Exercise date:** 2026-12-07  
 **Platform:** Splunk Enterprise 10.6.2.5  
 **Environment:** Ubuntu VMware NAT guest receiving Windows 11 host telemetry  
-**Status:** Day 6 Windows Security ingestion and failed-logon search practical completed. Day 7 authentication/session investigation completed and documented. All seven Day 6 screenshot files are uploaded in the evidence folder; Eight Day 7 screenshots have been privacy-reviewed, redacted and uploaded in the Day 7 authentication investigation evidence folder. Persistent alert setup remains pending.
+**Status:** Day 6 Windows Security ingestion and failed-logon search practical completed. Day 7 authentication/session investigation completed and documented. All seven Day 6 screenshot files are uploaded in the evidence folder; eight Day 7 screenshots have been privacy-reviewed, redacted and uploaded in the Day 7 authentication investigation evidence folder. Persistent alert setup remains pending.
 
 ## Additional Authentication Investigation
 
