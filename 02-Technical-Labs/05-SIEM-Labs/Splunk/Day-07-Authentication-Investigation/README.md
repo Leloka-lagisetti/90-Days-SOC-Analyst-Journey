@@ -3,7 +3,7 @@
 **Date:** 2026-12-08  
 **Platform:** Splunk Enterprise 10.6.2.5  
 **Data:** Windows Security channel, index `main`, sourcetype `XmlWinEventLog:Security`  
-**Status:** Core investigation completed. Day 7 screenshots require privacy review and upload.
+**Status:** Core investigation completed. Eight screenshots recovered from existing uploads, privacy-reviewed, redacted and packaged; binary upload remains pending.
 
 ## 1. Objective
 
@@ -200,10 +200,13 @@ Public reporting omits the full account email/UPN, Windows SID and personal work
 
 ## 11. Evidence and Next Steps
 
-Day 7 screenshots have not yet been uploaded. The screenshots contain account identifiers and require redaction before publication.
+Eight Day 7 screenshots were recovered from previously supplied uploads. Account email/UPN, workstation/domain identifiers, SIDs and per-session Logon IDs were redacted where present. The screenshots were converted to grayscale, resized for a compact public portfolio, and saved without EXIF metadata.
 
-- [ ] Redact Day 7 account email/UPN and SID from screenshots.
-- [ ] Upload reviewed screenshots to the Day 7 evidence folder.
+See the [Day 7 evidence index](evidence/README.md) for the eight filenames and what each screenshot demonstrates. A ZIP package named `Day-07-Splunk-Evidence-Redacted.zip` contains the redacted JPEGs and an upload index.
+
+- [x] Locate eight relevant screenshots from existing uploads.
+- [x] Redact personal account, workstation/domain, SID and per-session identifiers.
+- [ ] Upload the eight redacted JPEGs into the [Day 7 evidence folder](evidence/).
 - [x] Complete the core authentication investigation and SPL correlation exercise.
 
 **Related work:** [Day 7 Learning Journal](../../../../01-Learning-Journal/Day-07/README.md) and [Splunk SIEM Lab Overview](../README.md).
