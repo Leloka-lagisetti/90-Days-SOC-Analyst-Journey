@@ -91,6 +91,28 @@ The reviewed telemetry showed Windows SYSTEM/service activity, interactive and c
 
 No evidence in this exercise establishes malicious activity. A missing 4634 is a limitation of the available telemetry, not proof that the session remained active.
 
+## SOC L1 Interview Scenario Practice
+
+**Practice date:** 2026-12-08  
+**Format:** Verbal scenario-based exercises; these were simulations, not real incident investigations.
+
+Two scenarios were completed:
+
+1. **Repeated administrator failures followed by RDP success:** Assessed a sequence of failed Event ID 4625 logons, a successful RDP Event ID 4624 (Logon Type 10), Event ID 4672 special-privilege assignment and subsequent Event ID 4688 PowerShell process creation. The classification was high-priority suspected compromise, requiring evidence preservation and prompt SOC L2 escalation, but not yet confirmed compromise.
+2. **Office-spawned PowerShell and outbound connection:** Assessed an unfamiliar RDP login followed by `WINWORD.EXE` launching PowerShell with an encoded command and a connection to an unfamiliar external IP. Identified the need to inspect the command, parent/child process relationship, account context, session and network telemetry, and PowerShell logging.
+
+**Latest scenario assessment:** 8.5/10.
+
+### Improvement points recorded
+
+- Correlate failed and successful logons using account, source IP, destination host and timestamps; do not rely on a failed Event ID 4625 having the same usable Logon ID as the successful session.
+- Use the successful Event ID 4624 Logon ID to investigate related session activity such as Event ID 4672.
+- Distinguish Event ID 4688 (process creation) from Event ID 4663 (object access attempt).
+- Separate the RDP source IP from the destination IP contacted by PowerShell.
+- Validate the PowerShell command line, parent process, script-block logging (4104), module logging (4103), and relevant RDP session events before drawing conclusions.
+
+The scenario outcomes are learning assessments only. No real compromise was established or reported.
+
 ## Completion Tracker
 
 - [x] Analyse Event ID 4624 and Logon Type distribution.
