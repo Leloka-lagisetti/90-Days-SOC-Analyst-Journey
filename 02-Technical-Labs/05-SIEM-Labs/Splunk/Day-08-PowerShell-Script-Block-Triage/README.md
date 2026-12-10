@@ -4,7 +4,7 @@
 **Platform:** Splunk Enterprise 10.6.2.5  
 **Data source:** PowerShell Operational channel, index `main`, sourcetype `XmlWinEventLog:Microsoft-Windows-PowerShell/Operational`  
 **Windows Event ID:** 4104 (PowerShell Script Block Logging)  
-**Status:** Practical triage, marker-based classification and two SOC L1 interview questions completed. Final evidence screenshot upload remains.
+**Status:** Practical triage, marker-based classification, two SOC L1 interview questions and final evidence screenshot upload completed.
 
 ## 1. Objective
 
