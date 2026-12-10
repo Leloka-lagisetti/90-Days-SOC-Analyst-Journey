@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-09  
 **Tools:** Splunk Enterprise 10.6.2.5, Windows PowerShell Operational logs, Splunk SPL  
-**Status:** Core Event ID 4104 triage practical and two SOC L1 interview questions completed and documented. Final evidence screenshot upload remains.
+**Status:** Core Event ID 4104 triage practical, two SOC L1 interview questions and evidence screenshot upload completed and documented.
 
 ## Learning Goals
 
@@ -75,7 +75,7 @@ This completed checkpoint covers Event ID 4104 extraction and marker-based class
 - [x] Classify the two controlled lab markers.
 - [x] Validate the aggregate result: 86 Other, 2 Benign documentation, 2 Known lab simulation.
 - [x] Document the findings and interpretation.
-- [ ] Upload the privacy-reviewed Splunk results screenshot to the [Day 8 evidence folder](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-08-PowerShell-Script-Block-Triage/evidence/).
+- [x] Upload the privacy-reviewed Splunk results screenshot to the [Day 8 evidence folder](../../02-Technical-Labs/05-SIEM-Labs/Splunk/Day-08-PowerShell-Script-Block-Triage/evidence/).
 - [x] Complete two SOC L1 interview questions (scores: 6/10 and 7/10; average 6.5/10).
 
 ## Detailed Report
