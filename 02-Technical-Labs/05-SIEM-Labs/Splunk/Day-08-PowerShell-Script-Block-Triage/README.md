@@ -71,9 +71,9 @@ The Splunk results screenshot for this exercise should be stored in an `evidence
 
 Suggested filename:
 
-`01-Event-4104-ScriptBlock-Triage-Summary.png`
+`01-Event-4104-ScriptBlock-Triage-Summary.webp`
 
-**Evidence upload status:** Pending. The classification results were reviewed in Splunk; the screenshot still needs to be added to this repository folder.
+**Evidence status:** The screenshot has been cropped to the Splunk search/results area, with the private browser URL excluded. It is saved locally as `01-Event-4104-ScriptBlock-Triage-Summary.webp`. The binary file still needs to be added to this repository folder.
 
 ## 8. Skills Practised
 
@@ -134,7 +134,7 @@ The answer identified parent-child process investigation, network information, E
 - [x] Extract the `ScriptBlockText` field.
 - [x] Classify the two controlled lab markers.
 - [x] Verify the aggregate result: 86 Other, 2 Benign documentation, 2 Known lab simulation.
-- [ ] Upload the privacy-reviewed Splunk screenshot to the evidence folder.
+- [ ] Upload the privacy-reviewed WebP screenshot to the evidence folder.
 - [x] Complete the two SOC L1 interview questions (scores: 6/10 and 7/10; average 6.5/10).
 
 **Related work:** [Splunk SIEM Lab Overview](../README.md) and [Day 8 Learning Journal](../../../../01-Learning-Journal/Day-08/README.md).
