@@ -135,6 +135,6 @@ The answer identified parent-child process investigation, network information, E
 - [x] Classify the two controlled lab markers.
 - [x] Verify the aggregate result: 86 Other, 2 Benign documentation, 2 Known lab simulation.
 - [ ] Upload the privacy-reviewed Splunk screenshot to the evidence folder.
-- [ ] Complete the two SOC L1 interview questions.
+- [x] Complete the two SOC L1 interview questions (scores: 6/10 and 7/10; average 6.5/10).
 
-**Related work:** [Splunk SIEM Lab Overview](../README.md) and [Day 8 Learning Journal](../../../../01-Learning-Journal/Day-08/README.md) (to be added).
+**Related work:** [Splunk SIEM Lab Overview](../README.md) and [Day 8 Learning Journal](../../../../01-Learning-Journal/Day-08/README.md).
