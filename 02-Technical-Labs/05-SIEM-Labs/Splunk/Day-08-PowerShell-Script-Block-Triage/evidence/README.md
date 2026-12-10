@@ -1,24 +1,24 @@
 # Day 8 PowerShell Triage Evidence
 
 **Exercise date:** 2026-12-09  
-**Status:** Evidence index created. The Splunk screenshot still needs to be uploaded.
+**Status:** Screenshot prepared and privacy-reviewed. GitHub binary upload remains pending.
 
 ## Required screenshot
 
-| Suggested filename | What it should show |
-|---|---|
-| `01-Event-4104-ScriptBlock-Triage-Summary.png` | Splunk query filtering Event ID 4104 and aggregate classification counts: 86 Other, 2 Benign documentation, 2 Known lab simulation. |
+| Filename | Evidence captured | Publication status |
+|---|---|---|
+| `01-Event-4104-ScriptBlock-Triage-Summary.webp` | Splunk query filtering Event ID 4104 and aggregate classification counts: 86 Other, 2 Benign documentation, 2 Known lab simulation (90 total). | Prepared locally; upload to this folder pending. |
 
-## Privacy review before upload
+## Privacy review
 
-Check the screenshot for and redact, where present:
-- Personal account names or email addresses.
-- Hostnames and workstation identifiers.
-- Private IP addresses if they expose the lab environment.
-- Tokens, secrets or other unrelated sensitive information.
+The screenshot was cropped to the Splunk search and results area, excluding the browser address bar and private lab URL/IP. It was converted to grayscale and resized for a compact portfolio image. The SPL query and aggregate counts remain visible.
 
-Keep the SPL query and the aggregate counts readable. Do not alter the result values.
+Before publishing, check that no account names, workstation identifiers, tokens or unrelated sensitive details are visible.
 
 ## Interpretation reminder
 
 The 86 `Other` records are events that did not match either lab marker. They must not be described as confirmed malicious or confirmed benign based on this query alone.
+
+## Upload destination
+
+Place `01-Event-4104-ScriptBlock-Triage-Summary.webp` in this folder. The Day 8 investigation report and Day 8 learning journal link to this evidence index.
