@@ -16,7 +16,7 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 | Day 05 | Firewalls, VPNs, Proxies and NAT | Completed | [View](Day-05/) |
 | Day 06 | Windows Event Logs and Splunk SIEM | Core practical completed; seven Splunk screenshots uploaded; persistent alert pending | [View](Day-06/) |
 | Day 07 | Windows Authentication, Session Correlation and SOC Interview Scenarios | Practical, scenario practice and eight redacted evidence screenshots completed | [View](Day-07/) |
-| Day 08 | PowerShell Script-Block Triage (Event ID 4104) | Core practical and report completed; evidence upload and two SOC L1 questions pending | [View](Day-08/README.md) |
+| Day 08 | PowerShell Script-Block Triage (Event ID 4104) | Core practical, report and two SOC L1 interview questions completed; evidence screenshot upload pending | [View](Day-08/README.md) |
 | Day 09–90 | Upcoming learning activities | Planned | Coming soon |
 
 
@@ -24,7 +24,7 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 
 - **Day 6:** The seven Splunk evidence screenshots are uploaded. Save, schedule and validate the persistent failed-logon alert; later improve the detection with a sliding-window approach.
 - **Day 7:** Core authentication/session investigation and two verbal SOC L1 scenario exercises are complete. Latest scenario assessment: **8.5/10**. Eight Day 7 screenshots have been privacy-reviewed, redacted and uploaded to the Day 7 evidence folder.
-- **Day 8:** Completed Event ID 4104 extraction and marker-based triage in Splunk. The 90-event result was 86 Other, 2 Benign documentation and 2 Known lab simulation. The 86 Other records are unclassified by the two lab markers, not automatically suspicious. Remaining: upload the privacy-reviewed evidence screenshot and complete two SOC L1 interview questions. Broader Event ID 4103/4688, encoded-command and outbound-connection analysis remain separate follow-up work.
+- **Day 8:** Completed Event ID 4104 extraction and marker-based triage in Splunk. The 90-event result was 86 Other, 2 Benign documentation and 2 Known lab simulation. The 86 Other records are unclassified by the two lab markers, not automatically suspicious. Remaining: upload the privacy-reviewed evidence screenshot. Broader Event ID 4103/4688, encoded-command and outbound-connection analysis remain separate follow-up work.
 
 ## Daily Learning Record
 
