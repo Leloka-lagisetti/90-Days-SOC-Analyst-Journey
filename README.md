@@ -22,6 +22,7 @@ My current focus is building practical SOC capabilities through endpoint and net
 | [Scripts and Automation](./05-Scripts-and-Automation/) | Python and PowerShell security utilities |
 | [AI in SOC](./06-AI-in-SOC/) | Responsible AI-assisted alert analysis and SOC workflows |
 | [Certifications](./07-Certifications/) | Certification records and credentials |
+| [Job-focused 90-day roadmap](./90-Day-SOC-Analyst-Job-Search-Roadmap.md) | Six-day study schedule, hiring priorities, application targets and projected finish date |
 
 ## Practical Work
 
@@ -59,6 +60,10 @@ My current focus is building practical SOC capabilities through endpoint and net
 - Screenshots are stored alongside the relevant lab or incident report.
 - Sensitive information is removed from public evidence.
 - AI-generated suggestions are checked before being used in a security conclusion.
+
+## Job-Search Execution Plan
+
+The revised job-focused schedule uses 3–4 study hours per day, six days per week, and begins targeted applications before the 90-day challenge ends. See the [90-Day SOC Analyst Job-Search Execution Roadmap](./90-Day-SOC-Analyst-Job-Search-Roadmap.md) for the phase dates, weekly application targets and projected Day 90 finish of March 20, 2027 (assuming a December 16, 2026 restart and Sundays off).
 
 ## Career Objective
 
