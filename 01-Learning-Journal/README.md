@@ -17,14 +17,17 @@ It records the cybersecurity concepts I study, practical exercises I complete, t
 | Day 06 | Windows Event Logs and Splunk SIEM | Core practical completed; seven Splunk screenshots uploaded; persistent alert pending | [View](Day-06/) |
 | Day 07 | Windows Authentication, Session Correlation and SOC Interview Scenarios | Practical, scenario practice and eight redacted evidence screenshots completed | [View](Day-07/) |
 | Day 08 | PowerShell Script-Block Triage (Event ID 4104) | Core practical, report, two SOC L1 interview questions and evidence screenshot completed | [View](Day-08/README.md) |
-| Day 09–90 | Upcoming learning activities | Planned | Coming soon |
+| Day 09 | PowerShell Process and Threat Hunting | In progress: 2,313 Event ID 4688 records found; PowerShell-specific filter returned 0; raw XML inspection is next | [Execution plan](../90-Day-SOC-Analyst-Job-Search-Roadmap.md) |
+| Day 10–90 | Remaining SOC labs, investigations and job-readiness work | Scheduled through 2027-03-20 at six study days per week | [Execution plan](../90-Day-SOC-Analyst-Job-Search-Roadmap.md) |
 
 
 ## Current Follow-ups
 
 - **Day 6:** The seven Splunk evidence screenshots are uploaded. Save, schedule and validate the persistent failed-logon alert; later improve the detection with a sliding-window approach.
 - **Day 7:** Core authentication/session investigation and two verbal SOC L1 scenario exercises are complete. Latest scenario assessment: **8.5/10**. Eight Day 7 screenshots have been privacy-reviewed, redacted and uploaded to the Day 7 evidence folder.
-- **Day 8:** Completed Event ID 4104 extraction and marker-based triage in Splunk. The 90-event result was 86 Other, 2 Benign documentation and 2 Known lab simulation. The 86 Other records are unclassified by the two lab markers, not automatically suspicious. Day 8 evidence screenshot is uploaded and linked in the report. Broader Event ID 4103/4688, encoded-command and outbound-connection analysis remain separate follow-up work.
+- **Day 8:** Completed Event ID 4104 extraction and marker-based triage in Splunk. The 90-event result was 86 Other, 2 Benign documentation and 2 Known lab simulation. The 86 Other records are unclassified by the two lab markers, not automatically suspicious. Day 8 evidence screenshot is uploaded and linked in the report.
+- **Day 9:** In progress. An all-time search found 2,313 Event ID 4688 records on one host; the PowerShell-specific filter returned zero. Next: inspect five raw 4688 XML records before changing extraction logic. Do not infer that no PowerShell execution occurred.
+- **Job-search priority:** Study 3–4 hours per day, six days per week. Start targeted SOC L1 applications immediately and maintain weekly applications and interview practice alongside technical work. See the [job-focused 90-day roadmap](../90-Day-SOC-Analyst-Job-Search-Roadmap.md).
 
 ## Daily Learning Record
 
